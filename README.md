@@ -20,33 +20,52 @@
 
 ---
 
-## 🧑‍💻 `whoami`
+## 🧑‍💻 `whoami` — A Little About Me
 
 ```python
-class SagarKumar:
-
+class Developer:
     def __init__(self):
         self.name = "Sagar Kumar"
-        self.education = "B.Tech CSE"
+        self.education = "B.Tech - Computer Science"
         self.university = "Galgotias University"
-        self.role = ["Python Developer", "Data Analytics Enthusiast"]
-        self.interests = [
-            "Python Programming",
-            "Data Analytics",
-            "Data Visualization",
-            "Problem Solving",
-            "Technology"
+
+        self.title = "Developer & Data Analytics Enthusiast"
+
+        self.languages = [
+            "Python",
+            "SQL",
+            "JavaScript",
+            "C++"
         ]
-        self.current_focus = "Learning & Building"
 
-    def say_hi(self):
-        return "Turning curiosity into code and data into insights!"
+        self.exploring = {
+            "Data Analytics": [
+                "Pandas",
+                "NumPy",
+                "Matplotlib",
+                "Seaborn",
+                "Excel"
+            ],
+            "Development": [
+                "Python Programming",
+                "Web Development",
+                "Problem Solving"
+            ],
+            "Database": [
+                "SQL",
+                "MySQL",
+                "SQL Server"
+            ]
+        }
 
-me = SagarKumar()
-print(me.say_hi())
-```
+        self.goal = "Turning data into insights and ideas into reality."
 
----
+    def introduce(self):
+        print(f"Hello, World! I'm {self.name} 🚀")
+        print("Always learning. Always building.")
+
+developer = Developer()
+developer.introduce()
 
 ## ⚡ Tech Arsenal
 
