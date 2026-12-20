@@ -1,114 +1,143 @@
-# 👋 Hi, I'm Sagar Kumar
+<div align="center">
 
-### 🐍 Python Developer | Data Analytics Enthusiast | Software Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=SAGAR%20KUMAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Analyze%20%7C%20Innovate&descAlignY=60&descSize=18" width="100%"/>
 
-B.Tech Computer Science Graduate passionate about programming, data analysis, and solving real-world problems through technology.
+# Hey there! 👋 I'm Sagar
 
-Currently developing my skills in **Python, Data Analytics, SQL, and Data Visualization**, with a strong interest in transforming raw data into meaningful insights.
+### 🐍 Python Developer | 📊 Data Analytics Enthusiast | 💻 Tech Explorer
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Ideas+with+Python+%F0%9F%90%8D;Learning+Something+New+Every+Day+%F0%9F%9A%80;Exploring+the+World+of+Technology+%E2%9C%A8" alt="Typing SVG" />
 
-## 👨‍💻 About Me
+<br>
 
-- 🎓 B.Tech in Computer Science & Engineering – Galgotias University.
-- 🐍 Learning Python for programming, automation, and data analysis.
-- 📊 Exploring Data Analytics, data cleaning, and visualization.
-- 🗄️ Interested in SQL and database management.
-- 🧠 Passionate about problem-solving and analytical thinking.
-- 🌱 Continuously learning new technologies and building practical projects.
-- 📫 Email: **sagarmishra3635@gmail.com**
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sagarkumar1824)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sagar-kumar-4b2713252)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sagarmishra3635@gmail.com)
 
----
+![Profile Views](https://komarev.com/ghpvc/?username=Sagarkumar1824&label=PROFILE+VIEWS&color=00d9ff&style=flat-square)
 
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-- Python
-- JavaScript
-- C#
-- C++
-
-### 📊 Data Analytics & Visualization
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Microsoft Excel
-- Exploratory Data Analysis (EDA)
-
-### 🗄️ Database Management
-- SQL
-- MySQL
-- SQL Server
-- Database Design
-
-### 🌐 Web Technologies
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-
-### 🔧 Tools & Technologies
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-- Visual Studio
-- Postman
-- Microsoft Excel
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 🧑‍💻 `whoami`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sagarkumar1824&show_icons=true&theme=tokyonight)
+```python
+class SagarKumar:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sagarkumar1824&layout=compact&theme=tokyonight)
+    def __init__(self):
+        self.name = "Sagar Kumar"
+        self.education = "B.Tech CSE"
+        self.university = "Galgotias University"
+        self.role = ["Python Developer", "Data Analytics Enthusiast"]
+        self.interests = [
+            "Python Programming",
+            "Data Analytics",
+            "Data Visualization",
+            "Problem Solving",
+            "Technology"
+        ]
+        self.current_focus = "Learning & Building"
+
+    def say_hi(self):
+        return "Turning curiosity into code and data into insights!"
+
+me = SagarKumar()
+print(me.say_hi())
+```
 
 ---
 
-## 🚀 Projects
+## ⚡ Tech Arsenal
 
-Currently exploring and building projects in:
+<div align="center">
+
+### 🐍 Programming
+<img src="https://skillicons.dev/icons?i=python,cpp,cs,js" />
 
 ### 📊 Data Analytics
-- Python-Based Data Analysis
-- Exploratory Data Analysis (EDA)
-- Data Cleaning & Preprocessing
-- Data Visualization
-- SQL-Based Data Analysis
+<img src="https://skillicons.dev/icons?i=pandas,numpy" />
 
-### 💻 Software Development
-- Python Applications
-- Database-Driven Applications
-- Automation Projects
-- Problem-Solving Applications
+### 🌐 Web Technologies
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+
+### 🗄️ Database & Tools
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,visualstudio" />
+
+</div>
 
 ---
 
-## 🌱 Currently Learning
+## 📊 My Data Universe
 
-- Python Programming
-- Pandas & NumPy
-- Data Analytics
-- Exploratory Data Analysis
-- Data Visualization
-- Advanced SQL
-- Statistics for Data Analysis
-- Excel for Data Analytics
+- 🐍 Exploring Python and its powerful ecosystem.
+- 📈 Learning Data Analytics and Exploratory Data Analysis.
+- 🧹 Working with data cleaning and preprocessing.
+- 📊 Exploring data visualization and storytelling.
+- 🗄️ Strengthening SQL and database concepts.
+- 💡 Turning real-world problems into practical projects.
 
 ---
 
-## 🤝 Let's Connect
+## 🚀 What I'm Currently Working On
 
-- 💼 LinkedIn: [Connect with me](https://linkedin.com/in/sagar-kumar-4b2713252)
-- 🐙 GitHub: [Sagarkumar1824](https://github.com/Sagarkumar1824)
-- 📧 Email: sagarmishra3635@gmail.com
+| Area | Focus |
+|---|---|
+| 🐍 Python | Programming & Automation |
+| 📊 Data Analytics | EDA & Data Cleaning |
+| 📈 Visualization | Matplotlib & Seaborn |
+| 🗄️ SQL | Queries & Database Management |
+| 📉 Excel | Data Analysis & Reporting |
+| 💻 Development | Building Practical Applications |
 
 ---
 
-### ⭐ My Philosophy
+## 🏆 GitHub Statistics
 
-"Learning never stops. Every line of code, every dataset, and every problem is an opportunity to build something better."
+<div align="center">
 
-**Thanks for visiting my profile! 🚀**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sagarkumar1824&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sagarkumar1824&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Sagarkumar1824&theme=tokyonight&hide_border=true" width="70%" />
+
+</div>
+
+---
+
+## 🐍 Watch My Contributions Grow!
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/Sagarkumar1824/Sagarkumar1824/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+<div align="center">
+
+💬 Open to learning, collaborating, and building interesting projects.
+
+📧 **Email:** sagarmishra3635@gmail.com
+
+🔗 **LinkedIn:** [Sagar Kumar](https://linkedin.com/in/sagar-kumar-4b2713252)
+
+💻 **GitHub:** [@Sagarkumar1824](https://github.com/Sagarkumar1824)
+
+<br>
+
+### 💭 Developer's Mindset
+
+*"First, solve the problem. Then, write the code."*
+
+### ⭐ Thanks for visiting my digital space!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%"/>
+
+</div>
