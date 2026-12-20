@@ -20,55 +20,54 @@
 
 ---
 
-## 🧑‍💻 `whoami` — A Little About Me
+## 🧑‍🚀 SYSTEM PROFILE — `sagar.py`
 
 ```python
-class Developer:
-    def __init__(self):
-        self.name = "Sagar Kumar"
-        self.education = "B.Tech - Computer Science"
-        self.university = "Galgotias University"
+# ==========================================
+#  DEVELOPER PROFILE | VERSION 2.0
+# ==========================================
 
-        self.title = "Developer & Data Analytics Enthusiast"
+class SagarKumar:
 
-        self.languages = [
-            "Python",
-            "SQL",
-            "JavaScript",
-            "C++"
-        ]
+    name       = "Sagar Kumar"
+    education  = "B.Tech CSE"
+    university = "Galgotias University"
 
-        self.exploring = {
-            "Data Analytics": [
-                "Pandas",
-                "NumPy",
-                "Matplotlib",
-                "Seaborn",
-                "Excel"
-            ],
-            "Development": [
-                "Python Programming",
-                "Web Development",
-                "Problem Solving"
-            ],
-            "Database": [
-                "SQL",
-                "MySQL",
-                "SQL Server"
-            ]
-        }
+    designation = "Developer | Data Enthusiast"
 
-        self.goal = "Turning data into insights and ideas into reality."
+    skills = {
+        "Programming": ["Python", "SQL", "JavaScript", "C++"],
+        "Analytics": ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
+        "Database": ["MySQL", "SQL Server"],
+        "Tools": ["Git", "GitHub", "VS Code", "Excel"]
+    }
 
-    def introduce(self):
-        print(f"Hello, World! I'm {self.name} 🚀")
-        print("Always learning. Always building.")
+    currently_learning = [
+        "Python Development",
+        "Data Analytics",
+        "Exploratory Data Analysis",
+        "Data Visualization",
+        "Advanced SQL"
+    ]
 
-developer = Developer()
-developer.introduce()
+    mindset = "Think. Code. Analyze. Innovate."
+
+    def execute(self):
+        return "Turning ideas into reality. 🚀"
+
+
+developer = SagarKumar()
+print(developer.execute())
+
+# STATUS: Always Learning | Always Building
 ```
 
----
+<div align="center">
+
+![Status](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00d9ff?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-PYTHON_&_DATA_ANALYTICS-7B68EE?style=for-the-badge)
+
+</div>
 
 ## ⚡ TECH ARSENAL
 
