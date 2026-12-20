@@ -141,15 +141,7 @@ print(developer.execute())
 
 ---
 
-## 🐍 Watch My Contributions Grow!
-
-<div align="center">
-
 ![Snake animation](https://raw.githubusercontent.com/Sagarkumar1824/Sagarkumar1824/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
 
 ## 🎯 My Goals
 
