@@ -70,29 +70,37 @@ developer.introduce()
 
 ---
 
-## ⚡ Tech Arsenal
+## ⚡ TECH ARSENAL
 
 <div align="center">
 
-### 🐍 Programming Languages
+**💻 Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,cs,js" />
+<img src="https://skillicons.dev/icons?i=python,cpp,cs,js&theme=dark" height="42"/>
 
-### 📊 Data Analytics & Visualization
+<br>
 
-<img src="https://skillicons.dev/icons?i=pandas,numpy" />
+**📊 Data Analytics & Visualization**
 
-### 🌐 Web Technologies
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
+<br><br>
 
-### 🗄️ Database & Development Tools
+**🌐 Web Technologies**
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,visualstudio" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" height="42"/>
+
+<br>
+
+**🗄️ Database & Tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,visualstudio&theme=dark" height="42"/>
 
 </div>
-
----
 
 ## 📊 My Data Universe
 
