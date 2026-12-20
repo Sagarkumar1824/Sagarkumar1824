@@ -20,54 +20,22 @@
 
 ---
 
-## 🧑‍🚀 SYSTEM PROFILE — `sagar.py`
+## 👋 About Me
 
-```python
-# ==========================================
-#  DEVELOPER PROFILE | VERSION 2.0
-# ==========================================
+Hi, I'm **Sagar Kumar**, a Computer Science graduate from **Galgotias University**.
 
-class SagarKumar:
+I'm passionate about programming, data analytics, and building practical solutions through technology.
 
-    name       = "Sagar Kumar"
-    education  = "B.Tech CSE"
-    university = "Galgotias University"
+Currently exploring:
 
-    designation = "Developer | Data Enthusiast"
+- Python Development
+- Data Analytics & Visualization
+- SQL & Database Management
+- Software Development
 
-    skills = {
-        "Programming": ["Python", "SQL", "JavaScript", "C++"],
-        "Analytics": ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
-        "Database": ["MySQL", "SQL Server"],
-        "Tools": ["Git", "GitHub", "VS Code", "Excel"]
-    }
+I enjoy learning new technologies, solving problems, and turning ideas into working projects.
 
-    currently_learning = [
-        "Python Development",
-        "Data Analytics",
-        "Exploratory Data Analysis",
-        "Data Visualization",
-        "Advanced SQL"
-    ]
-
-    mindset = "Think. Code. Analyze. Innovate."
-
-    def execute(self):
-        return "Turning ideas into reality. 🚀"
-
-
-developer = SagarKumar()
-print(developer.execute())
-
-# STATUS: Always Learning | Always Building
-```
-
-<div align="center">
-
-![Status](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-00d9ff?style=for-the-badge)
-![Focus](https://img.shields.io/badge/FOCUS-PYTHON_&_DATA_ANALYTICS-7B68EE?style=for-the-badge)
-
-</div>
+---
 
 ## ⚡ TECH ARSENAL
 
