@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=SAGAR%20KUMAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Analyze%20%7C%20Innovate&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=SAGAR%20KUMAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20ANALYZE%20%7C%20INNOVATE&descAlignY=60&descSize=18" width="100%"/>
 
-# Hey there! 👋 I'm Sagar
+# Hey there! 👋 I'm Sagar Kumar
 
 ### 🐍 Python Developer | 📊 Data Analytics Enthusiast | 💻 Tech Explorer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Ideas+with+Python+%F0%9F%90%8D;Learning+Something+New+Every+Day+%F0%9F%9A%80;Exploring+the+World+of+Technology+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Ideas+with+Python+%F0%9F%90%8D;Learning+Something+New+Every+Day+%F0%9F%9A%80;Exploring+the+World+of+Technology+%E2%9C%A8" />
 
 <br>
 
@@ -66,21 +66,28 @@ class Developer:
 
 developer = Developer()
 developer.introduce()
+```
+
+---
 
 ## ⚡ Tech Arsenal
 
 <div align="center">
 
-### 🐍 Programming
+### 🐍 Programming Languages
+
 <img src="https://skillicons.dev/icons?i=python,cpp,cs,js" />
 
-### 📊 Data Analytics
+### 📊 Data Analytics & Visualization
+
 <img src="https://skillicons.dev/icons?i=pandas,numpy" />
 
 ### 🌐 Web Technologies
+
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
 
-### 🗄️ Database & Tools
+### 🗄️ Database & Development Tools
+
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,visualstudio" />
 
 </div>
@@ -101,7 +108,7 @@ developer.introduce()
 ## 🚀 What I'm Currently Working On
 
 | Area | Focus |
-|---|---|
+|:---|:---|
 | 🐍 Python | Programming & Automation |
 | 📊 Data Analytics | EDA & Data Cleaning |
 | 📈 Visualization | Matplotlib & Seaborn |
@@ -137,6 +144,17 @@ developer.introduce()
 
 ---
 
+## 🎯 My Goals
+
+- Master Python programming.
+- Develop strong Data Analytics skills.
+- Work on real-world datasets and analytical projects.
+- Improve SQL and database management.
+- Build projects that solve practical problems.
+- Continuously explore emerging technologies.
+
+---
+
 ## 🤝 Let's Connect & Collaborate
 
 <div align="center">
@@ -145,15 +163,17 @@ developer.introduce()
 
 📧 **Email:** sagarmishra3635@gmail.com
 
-🔗 **LinkedIn:** [Sagar Kumar](https://linkedin.com/in/sagar-kumar-4b2713252)
+💼 **LinkedIn:** [Sagar Kumar](https://linkedin.com/in/sagar-kumar-4b2713252)
 
-💻 **GitHub:** [@Sagarkumar1824](https://github.com/Sagarkumar1824)
+🐙 **GitHub:** [@Sagarkumar1824](https://github.com/Sagarkumar1824)
 
 <br>
 
 ### 💭 Developer's Mindset
 
 *"First, solve the problem. Then, write the code."*
+
+**Learning never stops. Every dataset tells a story, and every problem is an opportunity to innovate.**
 
 ### ⭐ Thanks for visiting my digital space!
 
